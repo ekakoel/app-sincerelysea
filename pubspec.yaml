@@ -13,7 +13,7 @@ dependencies:
   crypto: ^3.0.6
   provider: ^6.1.5
   shared_preferences: ^2.5.3
-  flutter_map: ^8.3.2
+  flutter_map: ^8.4.0
   latlong2: ^0.10.1
 
 dev_dependencies:
